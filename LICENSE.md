@@ -1,4 +1,4 @@
-# 
+# Automático Bitdefender Total Security plugins para Mac OS | Novo Bitdefender Total Security plugins para PC Windows. Com configurações privadas e suporte a linha de comando — otimizado para máximo desempenho em cada plataforma.
 
 
 
